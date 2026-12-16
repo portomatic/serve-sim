@@ -41,7 +41,7 @@ jobs:
   sim-test:
     permissions:
       contents: read
-    runs-on: macos-26
+    runs-on: macarm-macos-26
     # 25 (not 15) leaves headroom for per-file e2e retry: a malformed-HID frame
     # or mid-stream native crash can wedge the shared simulator. Reboot-and-retry
     # that file once; a real regression still fails both attempts.
